@@ -1,0 +1,9 @@
+---
+# Built by Claude (Claude Code, claude-opus-5-5) in an interactive session with Andrew Hipp, 2026-12-14.
+# Text from the WordPress post of the same date (database export, 2026-12-14).
+title: "Herbarium wrap-up, December 2024"
+---
+
+The herbarium wrapped up a strong year of outreach, including October table-top tours in the visitor center, which brought information about oaks and the herbarium collections to more than 900 visitors; a set of public tours in May and November; a collaborative Oak-stravaganza collections event that gave staff a deep dive into oak collections in the herbarium, library, and living collections; OAKtober open houses each Thursday of October; a Know-Your-Arboretum (KYA) lecture that illustrated the importance of Herbarium collections for biodiversity research; and public tours for Celebración de los Árboles and Destination Asia Festival.
+
+In addition, the herbarium completed two major accessibility projects this quarter. The "Relaxing the Collection Project" led by Herbarium Coordinator Lindsey Worcester was a multiyear project to update nomenclature of specimens and reallocate space throughout the collection to allow space for actively growing taxa (particularly oaks, basswoods, sedges, crabapples, walnuts, magnolias, and rhododendrons). Second, the Herbarium and IT together completed a multiyear project to mobilize herbarium data from BRAHMS to several international databases. As of this quarter, we are now feeding herbarium data for more than 102K of our vascular plant specimens, amounting to more than 5,800 species, directly to GBIF and SEINet (thus vplants.org and all the other portals that mirror SEINet). This project was led by Systematics Research Program Manager Marlene Hahn, with Sai Ravichandran (Director of Information Technology), Jeff Funderberg (Network Administrator), and Tom Turner from IT.

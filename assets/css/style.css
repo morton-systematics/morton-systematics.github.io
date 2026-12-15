@@ -1,0 +1,132 @@
+/* Built by Claude (Claude Code, claude-opus-5-5) in an interactive session with Andrew Hipp, 2026-12-14.
+   Simple stylesheet modeled on the WordPress Twenty Eleven theme used on the previous site.
+   Change colors in :root below. */
+:root {
+  --text: #373737;
+  --heading: #222;
+  --muted: #666;
+  --link: #1b8be0;
+  --bar: #222;
+  --rule: #ddd;
+  --page-bg: #e2e2e2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--page-bg);
+  color: var(--text);
+  font: 15px/1.625 "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+img { max-width: 100%; height: auto; }
+
+/* Page box */
+#page {
+  max-width: 1000px;
+  margin: 2em auto;
+  background: #fff;
+}
+
+/* Header */
+#branding { border-top: 2px solid #bbb; }
+#branding hgroup { padding: 2.4em 7.6% .8em; }
+#site-title { margin: 0; font-size: 30px; line-height: 1.2; }
+#site-title a { color: #111; font-weight: bold; }
+#site-title a:hover { color: var(--link); text-decoration: none; }
+#site-description { margin: .3em 0 0; font-size: 14px; font-weight: normal; color: #7a7a7a; }
+.header-image { display: block; width: 100%; }
+
+/* Menu bar */
+#access {
+  background: linear-gradient(#252525, #0a0a0a);
+  box-shadow: 0 1px 2px rgba(0,0,0,.4);
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0 7.6%;
+}
+#access a {
+  color: #eee;
+  font-size: 14px;
+  line-height: 3.333em;
+  padding: 0 1.2125em;
+}
+#access a:first-child { margin-left: -1.2125em; }
+#access a:hover, #access a.current {
+  background: #f9f9f9;
+  color: #373737;
+  text-decoration: none;
+}
+
+/* Content */
+#main { padding: 2.5em 7.6% 3em; }
+h1, h2, h3, h4 { color: var(--heading); line-height: 1.3; }
+.entry-title { font-size: 26px; margin: 0 0 .8em; }
+h2 { font-size: 20px; margin-top: 1.8em; }
+h3 { font-size: 16px; margin: 1.6em 0 .3em; }
+.entry-meta { color: var(--muted); font-size: 12px; margin-top: -1em; }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 2em 0; }
+blockquote { margin: 1.5em 0; padding-left: 1.2em; border-left: 3px solid var(--rule); color: var(--muted); }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; padding: .4em .6em; border-bottom: 1px solid var(--rule); }
+
+/* Image floated beside text: ![alt](src){: .right} */
+.right { float: right; margin: 0 0 1em 1.5em; max-width: 40%; }
+.left  { float: left;  margin: 0 1.5em 1em 0; max-width: 40%; }
+.clear { clear: both; }
+figure { margin: 1.5em 0; }
+figcaption, .caption { color: var(--muted); font-size: 13px; }
+
+/* People list: photo beside each entry */
+.person { display: flex; gap: 1.2em; margin: 1.4em 0; align-items: flex-start; }
+.person img { width: 110px; flex: none; border: 1px solid var(--rule); }
+.person h3 { margin-top: 0; }
+
+/* Note boxes for content to be updated */
+.note { background: #fff8e1; border: 1px solid #f0d58a; padding: .8em 1em; font-size: 14px; }
+
+/* News list */
+.post-list { list-style: none; padding: 0; }
+.post-list li { margin-bottom: 1em; }
+.post-list .entry-meta { margin: 0; }
+
+/* Publications */
+.pubs li { margin-bottom: .7em; }
+
+/* Footer */
+#colophon {
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 12px;
+  text-align: center;
+  padding: 1.5em 7.6%;
+}
+
+@media (max-width: 650px) {
+  #page { margin: 0; }
+  .right, .left { float: none; margin: 1em 0; max-width: 100%; }
+  .person { flex-direction: column; }
+}
+
+/* Mission / vision boxes on the home page (colors from the WordPress site) */
+.columns { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5em; margin: 1.5em 0; }
+.box { padding: 1em 1.2em; font-size: 14px; }
+.box h2 { margin-top: 0; font-size: 18px; color: inherit; }
+.box-dark { background: #383838; color: #fff; }
+.box-light { background: #e9eedd; color: #000; }
+
+/* Square team photos */
+.person img { height: 110px; object-fit: cover; }
+.person > p { margin: 0; flex: none; }
+
+/* Photo gallery: <div class="gallery" markdown="1"> ...images... </div> */
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: .6em; margin: 1.5em 0; }
+.gallery p { margin: 0; display: contents; }
+.gallery img { width: 100%; height: 170px; object-fit: cover; display: block; }
+
+details { margin: 1em 0; }
+summary { cursor: pointer; font-weight: bold; color: var(--heading); }
+
+@media (max-width: 650px) {
+  .columns { grid-template-columns: 1fr; }
+}

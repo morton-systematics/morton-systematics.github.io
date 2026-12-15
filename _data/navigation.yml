@@ -1,0 +1,16 @@
+# Built by Claude (Claude Code, claude-opus-5-5) in an interactive session with Andrew Hipp, 2026-12-14.
+# Top menu. Order here = order on the site.
+- title: Home
+  url: /
+- title: Research
+  url: /research/
+- title: People
+  url: /people/
+- title: Publications
+  url: /publications/
+- title: Herbarium
+  url: /herbarium/
+- title: Data & Code
+  url: /data-and-code/
+- title: News
+  url: /news/

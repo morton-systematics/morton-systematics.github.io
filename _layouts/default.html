@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+{% comment %} Built by Claude (Claude Code, claude-opus-5-5) in an interactive session with Andrew Hipp, 2026-12-14.
+  Page frame styled after the WordPress Twenty Eleven theme used on the previous site. {% endcomment %}
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="icon" href="{{ '/assets/img/favicon.ico' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+<div id="page">
+  <header id="branding">
+    <hgroup>
+      <h1 id="site-title"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
+      <h2 id="site-description">{{ site.description }}</h2>
+    </hgroup>
+    <a href="{{ '/' | relative_url }}"><img class="header-image" src="{{ page.header_image | default: site.header_image | relative_url }}" alt=""></a>
+    <nav id="access">
+      {% for item in site.data.navigation %}
+        {% assign active = false %}
+        {% if item.url == '/' and page.url == '/' %}{% assign active = true %}
+        {% elsif item.url != '/' and page.url contains item.url %}{% assign active = true %}{% endif %}
+        <a href="{{ item.url | relative_url }}"{% if active %} class="current"{% endif %}>{{ item.title }}</a>
+      {% endfor %}
+    </nav>
+  </header>
+
+  <main id="main">
+    {% if page.collection == 'posts' %}
+      <article>
+        <h1 class="entry-title">{{ page.title }}</h1>
+        <p class="entry-meta">Posted on {{ page.date | date: "%B %-d, %Y" }}</p>
+        {{ content }}
+      </article>
+    {% else %}
+      {% if page.title and page.url != '/' %}<h1 class="entry-title">{{ page.title }}</h1>{% endif %}
+      {{ content }}
+    {% endif %}
+  </main>
+
+  <footer id="colophon">{{ site.footer }}</footer>
+</div>
+</body>
+</html>

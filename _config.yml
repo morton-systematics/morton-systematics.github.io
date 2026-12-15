@@ -1,0 +1,31 @@
+# Built by Claude (Claude Code, claude-opus-5-5) in an interactive session with Andrew Hipp, 2026-12-14.
+# Site settings. After editing this file, push to GitHub to republish.
+title: Systematics Lab & Herbarium
+description: Plant systematics research and the herbarium of The Morton Arboretum
+
+# Banner image under the site title (1000 x 288 px works best).
+# A page can use a different one with  header_image: /assets/img/....jpg  in its front matter.
+header_image: /assets/img/header.jpg
+url: "https://morton-systematics.github.io"
+baseurl: ""
+
+# Shown in the footer
+footer: "The Morton Arboretum · Lisle, Illinois"
+
+markdown: kramdown
+permalink: /news/:year/:month/:day/:title/
+
+# Every page uses the default layout unless it says otherwise
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
+
+plugins:
+  - jekyll-seo-tag
+
+exclude:
+  - README.md
+  - INSTALL.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
