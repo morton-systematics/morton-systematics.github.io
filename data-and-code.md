@@ -5,7 +5,7 @@ permalink: /data-and-code/
 title: Data & Code
 ---
 
-R code used in our publications, along with functions of potentially general use. Code is commented, but there is no other documentation. Most functions were written for our own use, so please get in touch if you have questions.
+This is kind of an old and funky pile of R code used in publications over the years, _mostly_ from before I switched to GitHub. [That's probably a better place to go for most of our recent work](https://github.com/andrew-hipp), and most papers I've done analysis for over the past decade have a repository there. But here there are also some functions of potentially general use that I would be sad if I lost track of. Code is commented, but there is no other documentation. Most functions were written for our own use, so please get in touch if you have questions.
 
 ## Phylogenetic comparative analysis
 
