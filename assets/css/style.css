@@ -79,7 +79,7 @@ figcaption, .caption { color: var(--muted); font-size: 13px; }
 
 /* People list: photo beside each entry */
 .person { display: flex; gap: 1.2em; margin: 1.4em 0; align-items: flex-start; }
-.person img { width: 110px; flex: none; border: 1px solid var(--rule); }
+.person img { width: 250px; flex: none; border: 1px solid var(--rule); }
 .person h3 { margin-top: 0; }
 
 /* Note boxes for content to be updated */
