@@ -82,9 +82,8 @@ PhD student, U. of Chicago
 Speciation and macroevolution, primarily in oaks (_Quercus_) of Mexico and the arid southwest.
 
 <div class="person" markdown="1">
-
-<div markdown="1">
 ![Elanor Fuller](assets/img/people/efuller2026_resize.jpg)
+<div markdown="1">
 ### Elanor Fuller
 PhD student, U. of Chicago
 
