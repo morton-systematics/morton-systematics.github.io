@@ -13,11 +13,11 @@ title: People
 ![Andrew Hipp](/assets/img/people/hipp.jpg)
 <div markdown="1">
 ### Andrew Hipp
-Senior Scientist, Herbarium Director
+Herbarium Director and Lead Scientist in Plant Systematics
 
 Andrew heads the herbarium and systematics laboratory, conducting research on the origins and implications of plant biodiversity.
 
-[Email](mailto:ahipp@mortonarb.org) · [Google Scholar](https://scholar.google.com/citations?user=v7xpOrsAAAAJ&hl=en) · [Mastodon](https://ecoevo.social/@andrewlhipp)
+[Email](mailto:ahipp@mortonarb.org) · [Google Scholar](https://scholar.google.com/citations?user=v7xpOrsAAAAJ&hl=en) · [Bluesky](https://bsky.app/profile/andrewlhipp.bsky.social) · [Blog](https://botanistsfieldnotes.com/)
 </div>
 </div>
 
