@@ -116,7 +116,7 @@ figcaption, .caption { color: var(--muted); font-size: 13px; }
 .box-light { background: #e9eedd; color: #000; }
 
 /* Square team photos */
-.person img { height: 110px; object-fit: cover; }
+.person img { height: 250px; object-fit: cover; }
 .person > p { margin: 0; flex: none; }
 
 /* Photo gallery: <div class="gallery" markdown="1"> ...images... </div> */
