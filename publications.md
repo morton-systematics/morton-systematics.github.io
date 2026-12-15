@@ -8,13 +8,6 @@ title: Publications
 
 *A sample of publications from our lab over the past few years, not exhaustive. For more complete publication lists, see Google Scholar pages for [PI Hipp](https://scholar.google.com/citations?user=v7xpOrsAAAAJ&hl=en) and [individual lab members](/people/). Past or present lab members (including visiting researchers) are in bold.*
 
-<p class="note">Still to add (known from the old site but without full citations): Ribicoff et al. 2025, <em>Molecular Ecology</em> (bur oak introgression); Hipp &amp; Davis 2020, <em>Arnoldia</em> (winter and spring issues); and 2023–2025 papers generally.</p>
-
-## 2024
-
-1. **Hipp AL**. 2024. *[Oak Origins: From Acorns to Species and the Tree of Life](https://press.uchicago.edu/ucp/books/book/chicago/O/bo236998258.html)*. Illustrations by Rachel D. Davis. University of Chicago Press.
-1. *A sample of publications from our lab over the past few years, not exhaustive. For more complete publications lists, see Google Scholar* *or ResearchGate pages for [PI Hipp](https://scholar.google.com/citations?user=v7xpOrsAAAAJ&hl=en) and [individual lab members](https://systematics.mortonarb.org/people/)*. *Past or present lab members (including visiting researchers) are bold-faced.*
-
 ## 2022
 
 1. Barak RS, **Karimi N, Glasenhardt M-C,** Larkin DJ, Williams EW, **Hipp AL**. 2022. Phylogenetically and functionally diverse species mixes beget diverse experimental prairies, whether from seeds or plugs. *Restoration Ecology*, e13737. [https://doi.org/10.1111/rec.13737](https://doi.org/10.1111/rec.13737)
