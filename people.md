@@ -75,11 +75,12 @@ Evolution of geographic range size and population distribution in the genus *Bej
 ### Kieran Althaus
 PhD student, U. of Chicago
 
+Speciation and macroevolution, primarily in oaks (_Quercus_) of Mexico and the arid southwest.
+
 [Email](mailto:kalthaus@mortonarb.org)
 </div>
 </div>
 
-Speciation and macroevolution, primarily in oaks (_Quercus_) of Mexico and the arid southwest.
 
 <div class="person" markdown="1">
 ![Elanor Fuller](assets/img/people/efuller2026_resize.jpg)
