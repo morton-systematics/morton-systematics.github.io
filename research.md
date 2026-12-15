@@ -5,8 +5,6 @@ permalink: /research/
 title: Research
 ---
 
-![Acorns and leaves of Quercus resinosa](/assets/img/research/quercus-resinosa.jpg)
-
 Research in our lab focuses on the diversification and evolution of plant lineages. We use the tools of molecular phylogenetics, phylogenomics, morphometrics, population genetics and field ecology to address foundational questions regarding the origins and maintenance of plant biodiversity, often with conservation implications. Our work is mostly strongly specimen-based and linked to our role as one of the Chicago Region's leading herbaria.
 
 **Our projects address (and generally integrate across) three overarching questions:**
