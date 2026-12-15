@@ -1,0 +1,7 @@
+---
+title: "Successful oak collecting in Guatemala"
+---
+
+Silvia Alvarez-Clare (Global Tree Conservation Director), Valerie Lenis (GTCP Research Aide), Andrew Hipp (Herbarium Director and Plant Systematics Lead Scientist), and Elanor Fuller (Herbarium Affiliate and University of Chicago PhD Student) embarked on a 7-day botanical expedition across Guatemala to better understand the country’s oak diversity, taxonomy, and ecology. Hosted by partners at the University of San Carlos of Guatemala Herbarium, 12 scientists of varying career stages joined forces to travel nearly 1,200 km (745.6 mi) across more than15 sites representing diverse habitats, and collect rare oak specimens for herbarium vouchers and DNA analysis. In total, an estimated 24 oak species were collected. Two participants from Purdue University’s Human Dimensions Lab also joined the expedition and gathered insights into local perceptions of oaks and conservation. During the first few days, Isaac Courneya (Plant Pathology Research Assistant) joined the team at Ball Horticulture’s Floricultura site in Jalapa to assess and collect pathogen samples affecting native oak forests. This journey was a great success, and the information collected will be used to determine priorities for tree conservation in the region. 
+
+See some of our plant collections on [iNaturalist](https://www.inaturalist.org/observations?d1=2026-08-30&d2=2026-09-07&user_id=andrewhipp&verifiable=any).
