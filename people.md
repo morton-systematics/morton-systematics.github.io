@@ -63,30 +63,9 @@ Postdoctoral Researcher, Oak Population Genomics
 ### Senna Robeson
 PhD student, U. of Chicago
 
-Senna researches the evolution of geographic range size and population distribution in the genus *Bejaria* (tarflowers), and leaf morphology in *Acer* series *Saccharodendron* (hard maples).
+Evolution of geographic range size and population distribution in the genus *Bejaria* (tarflowers), and leaf morphology in *Acer* series *Saccharodendron* (hard maples).
 
 [Email](mailto:sbrobeson@uchicago.edu)
-</div>
-</div>
-
-<div class="person" markdown="1">
-![Ryan Fuller](/assets/img/people/fuller-ryan.jpg)
-<div markdown="1">
-### Ryan Fuller
-PhD student, U. of Chicago
-
-Phylogenetics of *Rhododendron*, focusing on the lepidote rhododendrons of the Hengduan Mountains, China.
-
-</div>
-</div>
-
-<div class="person" markdown="1">
-![Gabe Ribicoff](/assets/img/people/ribicoff.jpg)
-<div markdown="1">
-### Gabe Ribicoff
-Undergraduate researcher, U. of Chicago
-
-[Email](mailto:gribicoff1@uchicago.edu)
 </div>
 </div>
 
@@ -100,11 +79,16 @@ PhD student, U. of Chicago
 </div>
 </div>
 
+Speciation and macroevolution, primarily in oaks (_Quercus_) of Mexico and the arid southwest.
+
 <div class="person" markdown="1">
 
 <div markdown="1">
+![Elanor Fuller](assets/img/people/efuller2026_resize.jpg)
 ### Elanor Fuller
 PhD student, U. of Chicago
+
+Biogeography, taxonomy, and phylogenetics of oaks (_Quercus_), primarily in southern Mexico and Central America. 
 
 [Email](mailto:efuller@mortonarb.org)
 </div>
@@ -163,6 +147,7 @@ Also Research Associates of the Herbarium: **Scott Kobal**, **Nick Stoynoff**, *
 
 ### Graduate students
 
+1. Ryan Fuller, University of Chicago, PhD 2025. Phylogenetics of *Rhododendron*, focusing on the lepidote rhododendrons of the Hengduan Mountains, China.
 1. Rubén Martín Sánchez, CITA, visiting PhD student 2023: Morphological, anatomical and ecophysiological traits in oak species (genus *Quercus*).
 1. Shuai Liao, East China Normal University, 2019–2021: *Ficus* phylogenomics.
 1. Carmen Benitez-Benitez, Pablo de Olavide University, visiting PhD student 2018: *Carex* phylogenomics.
@@ -195,6 +180,7 @@ Also Research Associates of the Herbarium: **Scott Kobal**, **Nick Stoynoff**, *
 
 ### Undergraduate researchers
 
+1. Gabe Ribicoff (U of Chicago), 2022-2024
 1. Alice Bieda (NSF-REU), 2019
 1. Hayley Wagreich (NSF-RAHSS), 2019
 1. Elizabeth Gibbons (2018, 2019)
