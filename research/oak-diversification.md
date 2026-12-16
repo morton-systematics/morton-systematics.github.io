@@ -2,7 +2,7 @@
 # Built by Claude (Claude Code, claude-opus-5-5) in an interactive session with Andrew Hipp, 2026-12-14.
 # Text from the WordPress page "Phylogeny of oaks" (database export, 2026-12-14).
 permalink: /research/phylogeny-of-oaks/
-title: Phylogeny of oaks
+title: Oak diversification - taxonomy and phylogeny
 order: 1
 ---
 
@@ -15,6 +15,7 @@ This project has been supported by NSF-DEB Award #1146488, 2012–2016, the Arbo
 ## Selected publications from this work
 <p style="padding-left: 2em; text-indent: -2em;">Althaus KN, Hahn M, Alvarez-Clare S, Cavender-Bares J, Coombes AJ, González-Elizondo MS, González-Rodríguez A, Manos PS, Rodríguez-Correa H, Valencia-Ávalos- S, et al. 2026. Timing and origins of Mexican and Central American oak diversity. Proceedings of the National Academy of Sciences of the United States of America 123: e2537040123.</p>
 <p style="padding-left: 2em; text-indent: -2em;">Hipp AL, Althaus KN, Fuller EL, Hahn M, Larson DA, Mohn RA, Wang B, Manos PS. 2026. Resolving the oak tree of life: comparing RADseq and whole genome resequencing methods for oak phylogenetics. bioRxiv: 2026.05.14.725274.</p>
+<p style="padding-left: 2em; text-indent: -2em;">Koontz A, Alvarez-Claire S, Black A, Byrne A, Eason M, Griswold E, Hahn M, Haidet M, Knapp W, Loyd A, et al. 2026. Assessing the population genetics of Quercus tardifolia and other red oaks in west Texas. International Journal of Plant Sciences 187: 531–544.</p>
 <p style="padding-left: 2em; text-indent: -2em;">Morales-Saldaña S, Hipp AL, Valencia-Ávalos S, Hahn M, González-Elizondo MS, Gernandt DS, Pham KK, Oyama K, González-Rodríguez A. 2024. Divergence and reticulation in the Mexican white oaks: ecological and phylogenomic evidence on species limits and phylogenetic networks in the Quercus laeta complex (Fagaceae). Annals of Botany 133: 1007–1024.</p>
 <p style="padding-left: 2em; text-indent: -2em;">Denk T, Grimm GW, Hipp AL, Bouchal JM, Schulze E-D, Simeone MC. 2023. Niche evolution in a northern temperate tree lineage: biogeographical legacies in cork oaks (Quercus section Cerris). Annals of Botany 131: 769–787.</p>
 <p style="padding-left: 2em; text-indent: -2em;">Kaproth MA, Fredericksen BW, González-Rodríguez A, Hipp AL, Cavender-Bares J. 2023. Drought response strategies are coupled with leaf habit in 35 evergreen and deciduous oak (Quercus) species across a climatic gradient in the Americas. New Phytologist 239: 888–904.</p>
