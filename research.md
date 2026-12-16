@@ -15,7 +15,7 @@ Research in our lab focuses on the diversification and evolution of plant lineag
 
 ***What are the units and drivers of biodiversity?*** My lab group works across the tree of life to investigate the mechanisms underlying diversity at both macroevolutionary and microevolutionary scales. Our work aims to understand what species and lineages compose our world, how they come into existence and persist over time, and how we can use that information to develop useful classifications, identification resources, and management recommendations.
 
-## Projects
+## Projects and areas of ongoing research
 
 {% comment %}
 This list builds itself from the .md files in the research/ folder, using each file's title.
