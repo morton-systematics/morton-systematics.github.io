@@ -1,7 +1,7 @@
 ---
 # Built by Claude (Claude Code, claude-opus-5-5) in an interactive session with Andrew Hipp, 2026-12-14.
 # Text from the WordPress page "Phylogeny of oaks" (database export, 2026-12-14).
-permalink: /research/phylogeny-of-oaks/
+permalink: /research/oak-diversification/
 title: Oak diversification - taxonomy and phylogeny
 order: 1
 ---
