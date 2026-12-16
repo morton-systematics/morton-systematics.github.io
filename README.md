@@ -7,6 +7,8 @@ This is the guide for lab members who help keep the website up to date. The whol
 
 For installing Ruby to preview the site on your own computer, and for the GitHub publishing setup, see **[INSTALL.md](INSTALL.md)**.
 
+_Note: Site text was written by humans, mainly Andrew Hipp (ahipp@mortonarb.org), but ported from an older wordpress site by Claude (Claude Code, claude-opus-5-5) in an interactive session with Andrew, 2026-12-14. This README is currently entirely by Claude. Site updates after initial migration are also human-written._
+
 ---
 
 ## Two ways to make a change
