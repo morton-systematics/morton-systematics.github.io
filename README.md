@@ -137,7 +137,7 @@ You can delete your photo from `assets/img/people/` too.
    [← Research](/research/)
    ```
 
-2. Add a link to it in the **Projects** list in `research.md`.
+2. The page is added to the **Projects** list on the Research page automatically. To set its position, add a line such as `order: 4` to the front matter; projects without one are listed last, alphabetically by title.
 
 ### Add a page to the top menu
 

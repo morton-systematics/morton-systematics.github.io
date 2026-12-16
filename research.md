@@ -17,8 +17,16 @@ Research in our lab focuses on the diversification and evolution of plant lineag
 
 ## Projects
 
-- [Phylogeny of oaks](/research/phylogeny-of-oaks/)
-- [Understanding the biodiversity of tallgrass prairies](/research/prairie-restoration/)
-- [Biogeography of tarflowers](/research/biogeography-of-tarflowers/)
+{% comment %}
+This list builds itself from the .md files in the research/ folder, using each file's title.
+Files with "order: 1", "order: 2", ... in their front matter come first; the rest follow alphabetically.
+{% endcomment %}
+{%- assign projects = site.pages | where_exp: "p", "p.path contains 'research/'" -%}
+{%- assign ordered = projects | where_exp: "p", "p.order" | sort: "order" -%}
+{%- assign unordered = projects | where_exp: "p", "p.order == nil" | sort: "title" -%}
+{%- assign projects = ordered | concat: unordered %}
+{% for p in projects %}
+- [{{ p.title }}]({{ p.url | relative_url }})
+{%- endfor %}
 
 R code from our earlier publications is on the [Data & Code](/data-and-code/) page.

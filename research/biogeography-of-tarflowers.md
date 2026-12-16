@@ -4,6 +4,7 @@
 # Gallery shows 9 of the 26 photos from that page.
 permalink: /research/biogeography-of-tarflowers/
 title: Biogeography of tarflowers
+order: 3
 ---
 
 The genus *Bejaria* is a group of over 15 species of trees and shrubs that range widely in sand scrub, mountain cloud forests, and páramo (alpine savanna) habitats from the US (Florida), Cuba, and west-central Mexico south to central Bolivia. Despite their prominence in the landscape (including showy flowers, complex morphological diversity, and an ecologically dominant role in high-elevation zones in the Andes sometimes referred to as the "*Bejaria* belt") they have remained largely obscure to science in all aspects of their biology.

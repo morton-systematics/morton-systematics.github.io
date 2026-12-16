@@ -3,6 +3,7 @@
 # Text from the WordPress page "Phylogeny of oaks" (database export, 2026-12-14).
 permalink: /research/phylogeny-of-oaks/
 title: Phylogeny of oaks
+order: 1
 ---
 
 ![Oak phylogeny](/assets/img/research/oakPhylogeny.gif){: .right}

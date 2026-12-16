@@ -3,6 +3,7 @@
 # Text from the WordPress page "Understanding the biodiversity of tallgrass prairies" (database export, 2026-12-14).
 permalink: /research/prairie-restoration/
 title: Understanding the biodiversity of tallgrass prairies
+order: 2
 ---
 
 - Testing the effects of phylogenetic diversity on restoration outcomes in tallgrass prairie: [NSF-DEB Award #1354551](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1354551), 2014–2021
