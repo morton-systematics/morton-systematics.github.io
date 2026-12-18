@@ -200,6 +200,7 @@ Team Herbarium has been described as a Hotel California: you can check out, but 
 
 ### Graduate students
 
+1. César Rodr&iacute;guez, CIIDIR - Durango, visiting graduate student 2025: environmental interpretation, focusing on a trail in Durango, Mexico.
 1. Ryan Fuller, University of Chicago, PhD 2025. Phylogenetics of *Rhododendron*, focusing on the lepidote rhododendrons of the Hengduan Mountains, China.
 1. Rubén Martín Sánchez, CITA, visiting PhD student 2023: Morphological, anatomical and ecophysiological traits in oak species (genus *Quercus*).
 1. Shuai Liao, East China Normal University, 2019–2021: *Ficus* phylogenomics.
