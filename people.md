@@ -177,7 +177,6 @@ Team Herbarium has been described as a Hotel California: you can check out, but 
 
 1. Lily Hill (Herbarium & Research Intern, 2026). Bur oak experiment
 1. Binna Kim (Herbarium Intern, 2025). 
-1. Greta McNulty (Research Affiliate, 2024). 
 1. Alex Krupa (Research Technician Fellow, 2024-25). Bur oak experiment
 1. Zoe Bugnaski (Research Intern, bur oak experiment, 2025). Bur oak experiment
 1. Alison Branz (Research Intern, 2024). Dimensions of Biodiversity, Bur Oak Experimental Planting.
@@ -237,6 +236,7 @@ Team Herbarium has been described as a Hotel California: you can check out, but 
 
 1. Elizabeth Moreno (REU, 2026). Bur oak wood traits
 1. Katerina Winkler (REU/REEF, 2025). Are type specimens morphologically typical?
+1. Greta McNulty (Research Affiliate, 2024). Investigating oak trichomes, white oak species and hybrids
 1. Gabe Ribicoff (U of Chicago), 2022-2024
 1. Alice Bieda (NSF-REU), 2019
 1. Hayley Wagreich (NSF-RAHSS), 2019
