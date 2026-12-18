@@ -70,7 +70,7 @@ Evolution of geographic range size and population distribution in the genus *Bej
 </div>
 
 <div class="person" markdown="1">
-![Kieran Althaus](/assets/img/people/althaus.jpg)
+![Kieran Althaus](assets/img/people/Althaus2025_Oaxaca.jpg)
 <div markdown="1">
 ### Kieran Althaus
 PhD student, U. of Chicago
