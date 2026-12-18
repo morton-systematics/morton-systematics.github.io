@@ -105,6 +105,17 @@ Phenology of woody plants based on herbarium specimens.
 </div>
 </div>
 
+<div class="person" markdown="1">
+![Hailey Landon](assets/img/people/Landon_2026_herbarium.jpg)
+<div markdown="1">
+### Hailey Landon
+Undergraduate, James Madison University; REU / REEF participant, Herbarium
+
+Molecular evidence regarding putative oak hybrids in the Arboretum's living collections
+
+</div>
+</div>
+
 ## Research associates
 
 <div class="person" markdown="1">
