@@ -235,6 +235,8 @@ Team Herbarium has been described as a Hotel California: you can check out, but 
 
 ### Undergraduate researchers
 
+1. Elizabeth Moreno (REU, 2026). Bur oak wood traits
+1. Katerina Winkler (REU/REEF, 2025). Are type specimens morphologically typical?
 1. Gabe Ribicoff (U of Chicago), 2022-2024
 1. Alice Bieda (NSF-REU), 2019
 1. Hayley Wagreich (NSF-RAHSS), 2019
