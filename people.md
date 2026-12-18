@@ -94,7 +94,30 @@ Biogeography, taxonomy, and phylogenetics of oaks (_Quercus_), primarily in sout
 </div>
 </div>
 
+<div class="person" markdown="1">
+![Miriam Hafkin](assets/img/people/Hafkin_2026_WWEFS.jpg)
+<div markdown="1">
+### Miriam Hafkin
+Undergraduate, Pitzer College; REU / REEF participant, Herbarium
+
+Phenology of woody plants based on herbarium specimens. 
+
+</div>
+</div>
+
 ## Research associates
+
+<div class="person" markdown="1">
+![Alan Whittemore](assets/img/people/assets/img/people/Whittemore_2025_china.jpg)
+<div markdown="1">
+### Alan Whittemore
+Research Associate, Herbarium
+
+Plant systematics and evolution; woody plant evolution; Flora of North America; bryophytes 
+
+[Email](mailto:atwhittemore@gmail.com)
+</div>
+</div>
 
 <div class="person" markdown="1">
 ![Wayne Lampa](/assets/img/people/lampa.jpg)
@@ -120,7 +143,7 @@ Kathleen Marie Garness is a scientific illustrator with a focus on regional flor
 </div>
 </div>
 
-Also Research Associates of the Herbarium: **Scott Kobal**, **Nick Stoynoff**, **Alan Whittemore**, and **Gerould Wilhelm**.
+Also Research Associates of the Herbarium: **Scott Kobal**, **Nick Stoynoff**, and **Gerould Wilhelm**.
 
 ## Alumni
 
