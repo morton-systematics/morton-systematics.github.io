@@ -5,7 +5,7 @@ permalink: /people/
 title: People
 ---
 
-![Team Herbarium: a (partial!) virtual lab photo, Fall 2022](/assets/img/team-herbarium-2022.jpg)
+![Team Herbarium: a (partial!) lab photo, May 2026, Warren Woods Ecological Field Station](assets/img/people/LabPhoto-2025-05-04.jpg)
 
 ## Staff
 
