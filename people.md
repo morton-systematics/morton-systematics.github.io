@@ -5,7 +5,10 @@ permalink: /people/
 title: People
 ---
 
-![Team Herbarium: a (partial!) lab photo, May 2026, Warren Woods Ecological Field Station](assets/img/people/LabPhoto-2025-05-04.jpg)
+![Team Herbarium: a (partial!) lab photo, May 2026, Warren Woods Ecological Field Station](assets/img/people/LabPhoto-2025-05-04.jpg){: style="float: left; margin-right: 1.5em; margin-bottom: 1em;"}
+It is difficult to get everyone together for a lab photo! so here's a nice shot of _some_ of the crew, May 2026, collecting plants at Warren Woods Ecological Field Station.
+
+Our lab and herbarium group--often, "Team Herbarium" for short--is a mix of staff, students, and research affiliates, as well as many who have been part of the lab in the past and continue to stay active, or are independent or affiliated with other labs and join us from time to time. This list gives you a sense of who we are now (as of December 2026). It's always kind of in flux, and always a fun group.
 
 ## Staff
 
