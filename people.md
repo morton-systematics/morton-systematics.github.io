@@ -101,7 +101,6 @@ Biogeography, taxonomy, and phylogenetics of oaks (_Quercus_), primarily in sout
 Undergraduate, Pitzer College; REU / REEF participant, Herbarium
 
 Phenology of woody plants based on herbarium specimens. 
-
 </div>
 </div>
 
@@ -111,15 +110,14 @@ Phenology of woody plants based on herbarium specimens.
 ### Hailey Landon
 Undergraduate, James Madison University; REU / REEF participant, Herbarium
 
-Molecular evidence regarding putative oak hybrids in the Arboretum's living collections
-
+Molecular evidence regarding putative oak hybrids in the Arboretum's living collections.
 </div>
 </div>
 
 ## Research associates
 
 <div class="person" markdown="1">
-![Alan Whittemore](assets/img/people/assets/img/people/Whittemore_2025_china.jpg)
+![Alan Whittemore](assets/img/people/Whittemore_2025_china.jpg)
 <div markdown="1">
 ### Alan Whittemore
 Research Associate, Herbarium
