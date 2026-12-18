@@ -34,7 +34,7 @@ Marlene conducts and oversees research in our lab, working closely with interns,
 </div>
 
 <div class="person" markdown="1">
-![Lindsey Worcester](/assets/img/people/worcester.png)
+![Lindsey Worcester](assets/img/people/Worcester_2025_WWEFS.jpg)
 <div markdown="1">
 ### Lindsey Worcester
 Herbarium Coordinator
@@ -46,7 +46,7 @@ Lindsey manages day-to-day operations in the herbarium and conducts systematics 
 </div>
 
 <div class="person" markdown="1">
-![Rebekah Mohn](/assets/img/people/mohn.jpg)
+![Rebekah Mohn](assets/img/people/Mohn_china_2025.jpg)
 <div markdown="1">
 ### Rebekah Mohn
 Postdoctoral Researcher, Oak Population Genomics
