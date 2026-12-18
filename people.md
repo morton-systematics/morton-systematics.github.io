@@ -174,6 +174,11 @@ Team Herbarium has been described as a Hotel California: you can check out, but 
 
 ### Staff
 
+1. Binna Kim (Herbarium Intern, 2025). 
+1. Lily Hill (Herbarium & Research Intern, 2026). Bur oak experiment
+1. Greta McNulty (Research Affiliate, 2024). 
+1. Alex Krupa (Research Technician Fellow, 2024-25). Bur oak experiment
+1. Zoe Bugnaski (Research Intern, bur oak experiment, 2025). Bur oak experiment
 1. Alison Branz (Research Intern, 2024). Dimensions of Biodiversity, Bur Oak Experimental Planting.
 1. Aubrie Bogle (Herbarium Intern, 2024).
 1. Malena Georgopulas (Research Technician Fellow, 2023–2024). Herbarium.
