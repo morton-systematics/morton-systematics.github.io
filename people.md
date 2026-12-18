@@ -58,18 +58,6 @@ Postdoctoral Researcher, Oak Population Genomics
 ## Students
 
 <div class="person" markdown="1">
-![Senna Robeson](/assets/img/people/robeson.jpg)
-<div markdown="1">
-### Senna Robeson
-PhD student, U. of Chicago
-
-Evolution of geographic range size and population distribution in the genus *Bejaria* (tarflowers), and leaf morphology in *Acer* series *Saccharodendron* (hard maples).
-
-[Email](mailto:sbrobeson@uchicago.edu)
-</div>
-</div>
-
-<div class="person" markdown="1">
 ![Kieran Althaus](assets/img/people/Althaus2025_Oaxaca.jpg)
 <div markdown="1">
 ### Kieran Althaus
@@ -115,6 +103,18 @@ Molecular evidence regarding putative oak hybrids in the Arboretum's living coll
 </div>
 
 ## Research associates
+
+<div class="person" markdown="1">
+![Senna Robeson](/assets/img/people/robeson.jpg)
+<div markdown="1">
+### Senna Robeson
+Former PhD student,  U. of Chicago, now Dr. Robeson!
+
+Evolution of geographic range size and population distribution in the genus *Bejaria* (tarflowers), and leaf morphology in *Acer* series *Saccharodendron* (hard maples).
+
+[Email](mailto:sbrobeson@uchicago.edu)
+</div>
+</div>
 
 <div class="person" markdown="1">
 ![Alan Whittemore](assets/img/people/Whittemore_2025_china.jpg)
