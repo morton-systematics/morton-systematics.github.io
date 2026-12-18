@@ -155,19 +155,19 @@ Kathleen Marie Garness is a scientific illustrator with a focus on regional flor
 Also Research Associates of the Herbarium: **Scott Kobal**, **Nick Stoynoff**, and **Gerould Wilhelm**.
 
 ## Distant neighbors
-Team Herbarium has been described as a Hotel California: you can check out, but you can never leave. Not in a bad way! But we have a number of people who are still lab-adjacent: alumni, some of them, others part of other labs or independent, all still active enough that we're putting them in the ["distant neighors"](https://www.google.com/books/edition/Distant_Neighbors/Hd4REAAAQBAJ?hl=en&gbpv=0) category for now. In no particular order: 
+Team Herbarium has been described as a Hotel California: you can check out, but you can never leave. Not in a bad way! But we have a number of people who are still lab-adjacent: alumni, some of them, others part of other labs or independent, all still active enough that we're putting them in the ["distant neighors"](https://www.google.com/books/edition/Distant_Neighbors/Hd4REAAAQBAJ?hl=en&gbpv=0) category for now. Alphabetized by first name, because why not: 
 
-* Marcial Escudero, University of Seville
 * Drew Larson, University of Edinburgh
 * Elliot Gardner, Case Western University
-* Kasey Pham, National Tropical Botanical Garden
+* Emma Leavens, The Morton Arboretum
 * Jazmine Harry, Independent
 * Jeff Grant, Downers Grove North High School
-* Lily Durkee, Ft. Collins Science Center
-* Mira Garner, University of Chicago
-* Emma Leavens, The Morton Arboretum
 * Jesse Parker, University of Chicago
+* Kasey Pham, National Tropical Botanical Garden
+* Lily Durkee, Ft. Collins Science Center
+* Marcial Escudero, University of Seville
 * Mary-Claire Glasenhardt, Independent
+* Mira Garner, University of Chicago
 * Will Yaeger, University of Chicago
 
 ## Alumni
