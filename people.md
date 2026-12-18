@@ -239,7 +239,6 @@ Team Herbarium has been described as a Hotel California: you can check out, but 
 1. Greta McNulty (Research Affiliate, 2024). Investigating oak trichomes, white oak species and hybrids
 1. Gabe Ribicoff (U of Chicago), 2022-2024
 1. Alice Bieda (NSF-REU), 2019
-1. Hayley Wagreich (NSF-RAHSS), 2019
 1. Elizabeth Gibbons (2018, 2019)
 1. Alyssa Barrantes (NSF-REU, 2018)
 1. Ashley Tuffin (2017–2018)
@@ -265,7 +264,7 @@ Team Herbarium has been described as a Hotel California: you can check out, but 
 
 ### High school researchers
 
-Jozelle Arenz (2019), Zachary McDermott (2019), Alice Bieda (2018), Marion Deal (2018), Emily Grigg (2017), Seamus Flannery (2017), Hayleigh Wagreich (2016, 2017), Elizabeth Eboli (2015), Rosemary Kallarackal (2015), Kasey Pham (2014), Alexa Cotton (2012, 2013, 2014).
+Hayley Wagreich (2019), Jozelle Arenz (2019), Zachary McDermott (2019), Alice Bieda (2018), Marion Deal (2018), Emily Grigg (2017), Seamus Flannery (2017), Hayleigh Wagreich (2016, 2017), Elizabeth Eboli (2015), Rosemary Kallarackal (2015), Kasey Pham (2014), Alexa Cotton (2012, 2013, 2014).
 
 ### K-12 teachers trained in our lab
 
