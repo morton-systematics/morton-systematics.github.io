@@ -4,7 +4,7 @@ title: Tree speciation and introgression
 order: 2
 ---
 
-![Hipp et al. 2019, Fig. 6](assets/img/research/Hipp-et-al-2019-Fig6.png "Hipp et al. 2019, Fig. 6"){: .right}
+![Hipp et al. 2019, Fig. 6](/assets/img/research/Hipp-et-al-2019-Fig6.png "Hipp et al. 2019, Fig. 6"){: .right}
 
 A key part of our research is understanding how tree species arise, how allele movement between species (introgression) shapes adaptation, and how the genome is shaped by and shapes speciation. Most of our work in this area is in oaks (_Quercus_), but we have also worked in _Ulmus_, _Ficus_, _Malus_, and _Tilia_, and sedges (_Carex_). This work overlaps with our phylogenetic work, _q.v._ More to be said on this; for now, a few representative publications:
 
