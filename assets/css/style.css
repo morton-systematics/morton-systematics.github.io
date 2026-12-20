@@ -130,3 +130,7 @@ summary { cursor: pointer; font-weight: bold; color: var(--heading); }
 @media (max-width: 650px) {
   .columns { grid-template-columns: 1fr; }
 }
+
+/* Citation lists with hanging indents: wrap in <div class="refs" markdown="1"> ... </div>,
+   one citation per paragraph (blank line between). Markdown works inside. */
+.refs p { padding-left: 2em; text-indent: -2em; }
