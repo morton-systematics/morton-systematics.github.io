@@ -30,8 +30,8 @@ The herbarium depends on our more than 30 active volunteers, who collect plants,
 
 ## Resources
 
-- [Guide to the common mosses of The Morton Arboretum](/assets/docs/Morton-Arboretum-Moss-Guide-2023.pdf) (Lampa, Kobal, Kobal and Armstrong 2023; PDF, 18 MB)
-- [Checklist of the spontaneous plants of The Morton Arboretum and Hidden Lake Forest Preserve](/assets/docs/MortonArbPlantChecklist.v1-2.pdf) (Sturner and Hipp 2012; PDF)
+- [Guide to the common mosses of The Morton Arboretum](/assets/docs/Morton-Arboretum-Moss-Guide-2023.pdf){:target="_blank" rel="noopener noreferrer"} (Lampa, Kobal, Kobal and Armstrong 2023; PDF, 18 MB)
+- [Checklist of the spontaneous plants of The Morton Arboretum and Hidden Lake Forest Preserve](/assets/docs/MortonArbPlantChecklist.v1-2.pdf){:target="_blank" rel="noopener noreferrer"} (Sturner and Hipp 2012; PDF)
 - [Fostering a Natural History Community](https://bioone.org/journals/systematic-botany/volume-50/issue-3/036364425X17658366236626/Fostering-a-Natural-History-Community/10.1600/036364425X17658366236626.full){:target="_blank" rel="noopener noreferrer"}. Hipp AL. 2025. Systematic Botany 50: 179–184.
 - [What is an herbarium?](https://www.quarantinepubliclibrary.com/what-is-an-herbarium-by-andrew-hipp){:target="_blank" rel="noopener noreferrer"} Hipp AL. 2020. Quarantine Public Library.
-- [Aquatic Invasive Plants and their Look-Alikes: A specimen-based guide to identication in the Great Lakes Region](/assets/docs/Worcester-et-al_AquaticInvasivePlantGuide.pdf). Miller A, Worcester L, Hipp A, Cameron K. 2017. Lisle: The Morton Arboretum.
+- [Aquatic Invasive Plants and their Look-Alikes: A specimen-based guide to identication in the Great Lakes Region](/assets/docs/Worcester-et-al_AquaticInvasivePlantGuide.pdf){:target="_blank" rel="noopener noreferrer"}. Miller A, Worcester L, Hipp A, Cameron K. 2017. Lisle: The Morton Arboretum.
