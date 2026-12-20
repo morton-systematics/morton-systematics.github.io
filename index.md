@@ -10,7 +10,9 @@ Welcome to the Systematics Lab and Herbarium of [The Morton Arboretum](https://m
 <div class="box box-dark" markdown="1">
 ## Lab Mission
 
-The Plant Systematics Lab asks three fundamental questions: *When and how did plant species and lineages arise? What genetic and physical traits delimit plant species and lineages? How do species' attributes shape our world?*
+<!-- The Plant Systematics Lab asks three fundamental questions: *When and how did plant species and lineages arise? What genetic and physical traits delimit plant species and lineages? How do species' attributes shape our world?* -->
+
+The Plan Systematics Lab asks three fundamental questions: *How does introgressive gene flow shape terrestrial biodiversity? How does the tree of life shape the assembly of biotic communities and inform management? What are the units and drivers of biodiversity?* Together, these questions allow us to investigate how biodiversity shapes our world.
 
 Rooted in systematics and specimen-based natural history, we work at the interface of species, clades, communities, and genomes. We integrate our research with mentorship across all levels of experience, with the goal of cultivating scientific identity and the habits of close observation.
 </div>
