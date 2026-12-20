@@ -25,7 +25,7 @@ Andrew heads the herbarium and systematics laboratory, conducting research on th
 </div>
 
 <div class="person" markdown="1">
-![Marlene Hahn](/assets/img/people/hahn.jpg)
+![Marlene Hahn](/assets/img/people/Hahn-Berrien2025.jpg)
 <div markdown="1">
 ### Marlene Hahn
 Plant Systematics Research Program Manager
