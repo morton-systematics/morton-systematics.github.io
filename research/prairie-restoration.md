@@ -2,7 +2,7 @@
 # Built by Claude (Claude Code, claude-opus-5-5) in an interactive session with Andrew Hipp, 2026-12-14.
 # Text from the WordPress page "Understanding the biodiversity of tallgrass prairies" (database export, 2026-12-14).
 permalink: /research/prairie-restoration/
-title: Understanding the biodiversity of tallgrass prairies
+title: Tallgrass prairie biodiversity
 order: 3
 ---
 
