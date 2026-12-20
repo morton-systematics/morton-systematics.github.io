@@ -5,7 +5,7 @@ permalink: /people/
 title: People
 ---
 
-![Team Herbarium: a (partial!) lab photo, May 2026, Warren Woods Ecological Field Station](assets/img/people/LabPhoto-2025-05-04.jpg){: style="float: left; margin-right: 1.5em; margin-bottom: 1em;"}
+![Team Herbarium: a (partial!) lab photo, May 2026, Warren Woods Ecological Field Station](/assets/img/people/LabPhoto-2025-05-04.jpg){: style="float: left; margin-right: 1.5em; margin-bottom: 1em;"}
 It is difficult to get everyone together for a lab photo! so here's a nice shot of _some_ of the crew, May 2026, collecting plants at Warren Woods Ecological Field Station.
 
 Our lab and herbarium group--often, "Team Herbarium" for short--is a mix of staff, students, and research affiliates, as well as many who have been part of the lab in the past and continue to stay active, or are independent or affiliated with other labs and join us from time to time. This list gives you a sense of who we are now (as of December 2026). It's always kind of in flux, and always a fun group.
@@ -37,7 +37,7 @@ Marlene conducts and oversees research in our lab, working closely with interns,
 </div>
 
 <div class="person" markdown="1">
-![Lindsey Worcester](assets/img/people/Worcester_2025_WWEFS.jpg)
+![Lindsey Worcester](/assets/img/people/Worcester_2025_WWEFS.jpg)
 <div markdown="1">
 ### Lindsey Worcester
 Herbarium Coordinator
@@ -49,7 +49,7 @@ Lindsey manages day-to-day operations in the herbarium and conducts systematics 
 </div>
 
 <div class="person" markdown="1">
-![Rebekah Mohn](assets/img/people/Mohn_china_2025.jpg)
+![Rebekah Mohn](/assets/img/people/Mohn_china_2025.jpg)
 <div markdown="1">
 ### Rebekah Mohn
 Postdoctoral Researcher, Oak Population Genomics
@@ -61,7 +61,7 @@ Postdoctoral Researcher, Oak Population Genomics
 ## Students
 
 <div class="person" markdown="1">
-![Kieran Althaus](assets/img/people/Althaus2025_Oaxaca.jpg)
+![Kieran Althaus](/assets/img/people/Althaus2025_Oaxaca.jpg)
 <div markdown="1">
 ### Kieran Althaus
 PhD student, U. of Chicago
@@ -74,7 +74,7 @@ Speciation and macroevolution, primarily in oaks (_Quercus_) of Mexico and the a
 
 
 <div class="person" markdown="1">
-![Elanor Fuller](assets/img/people/efuller2026_resize.jpg)
+![Elanor Fuller](/assets/img/people/efuller2026_resize.jpg)
 <div markdown="1">
 ### Elanor Fuller
 PhD student, U. of Chicago
@@ -86,7 +86,19 @@ Biogeography, taxonomy, and phylogenetics of oaks (_Quercus_), primarily in sout
 </div>
 
 <div class="person" markdown="1">
-![Miriam Hafkin](assets/img/people/Hafkin_2026_WWEFS.jpg)
+![Mia Gaughan](/assets/img/people/Gaughan_2026.jpg)
+<div markdown="1">
+### Mia Gaughan
+PhD student, Washington University in St. Louis; Graduate Research Fellow 2027, The Morton Arboretum
+
+Plant-herbivore interactions, with a primary interest in plant defense. 
+
+[Email](mailto:gmia@wustl.edu)
+</div>
+</div>
+
+<div class="person" markdown="1">
+![Miriam Hafkin](/assets/img/people/Hafkin_2026_WWEFS.jpg)
 <div markdown="1">
 ### Miriam Hafkin
 Undergraduate, Pitzer College; REU / REEF participant, Herbarium
@@ -96,7 +108,7 @@ Phenology of woody plants based on herbarium specimens.
 </div>
 
 <div class="person" markdown="1">
-![Hailey Landon](assets/img/people/Landon_2026_herbarium.jpg)
+![Hailey Landon](/assets/img/people/Landon_2026_herbarium.jpg)
 <div markdown="1">
 ### Hailey Landon
 Undergraduate, James Madison University; REU / REEF participant, Herbarium
@@ -120,7 +132,7 @@ Evolution of geographic range size and population distribution in the genus *Bej
 </div>
 
 <div class="person" markdown="1">
-![Alan Whittemore](assets/img/people/Whittemore_2025_china.jpg)
+![Alan Whittemore](/assets/img/people/Whittemore_2025_china.jpg)
 <div markdown="1">
 ### Alan Whittemore
 Research Associate, Herbarium
