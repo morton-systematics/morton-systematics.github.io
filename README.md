@@ -55,8 +55,9 @@ Check the **Actions** tab on GitHub. A green check means the site is live with y
 | Site title, tagline, banner image, footer | `_config.yml` |
 | Colors and fonts | `assets/css/style.css` |
 | Page frame (header, menu, footer) | `_layouts/default.html` |
+| Link previews (Bluesky cards etc.) | `_includes/social-meta.html` |
 
-You should rarely need to touch the last three rows. Please check with Andrew before changing them.
+You should rarely need to touch the last four rows. Please check with Andrew before changing them.
 
 ---
 
@@ -167,6 +168,49 @@ Create the page (as above, with its own `permalink`), then add two lines to `_da
   ```
 
 - **Photo grid:** put images between `<div class="gallery" markdown="1">` and `</div>`, one per line.
+
+### Citation lists with hanging indents
+
+On research pages (or anywhere else), wrap a list of references in a `refs` block. Put a blank line between citations. Markdown (italics, bold, links) works inside:
+
+```
+<div class="refs" markdown="1">
+
+Hipp AL, Manos PS. 2020. Genomic landscape of the global oak phylogeny. *New Phytologist* 226: 1198–1212. [doi](https://doi.org/...)
+
+McVay JD, Hipp AL, Manos PS. 2017. A genetic legacy of introgression confounds phylogeny and biogeography in oaks. *Proc. R. Soc. B* 284: 20170300.
+
+</div>
+```
+
+Keep the blank line after the opening `<div ...>` and before `</div>`. The indent size is set by the `.refs p` rule in `assets/css/style.css`.
+
+### Link previews (Bluesky, Mastodon, Slack, etc.)
+
+When someone pastes a page's URL into Bluesky (or Slack, Mastodon, email clients…), it shows a card with the page's **title**, an **image**, and a short **description**. These are filled in automatically for every page and news post:
+
+| Card part | Where it comes from, in order of preference |
+|---|---|
+| Title | The page's `title:` in its front matter |
+| Image | `image:` in front matter → otherwise the **first image on the page** → otherwise the site banner (`header_image` in `_config.yml`) |
+| Description | `description:` in front matter → otherwise the page's **first paragraph of text** (cut to about 200 characters) → otherwise the site tagline |
+
+Usually you don't have to do anything. To choose a different image or write your own blurb, add either line to the page's front matter:
+
+```
+---
+title: Sedge diversity
+image: /assets/img/research/some-better-photo.jpg
+description: One or two plain sentences about the page, no Markdown.
+---
+```
+
+Tips:
+
+- Cards crop images to a wide shape (about 1.91 : 1, e.g. 1200 × 630 px), keeping the middle. Wide photos work best; for a tall figure, consider setting `image:` to a wider photo.
+- Bluesky reads the page when you paste the link into a new post, so changes show up in new posts only (old posts keep their old card). Wait for the site to finish rebuilding (green check in **Actions**) before pasting.
+- To check a page, paste its URL into the Bluesky post composer; the card preview appears before you post, so you don't need to publish anything. Or view the page source in your browser and look for the `og:image` and `og:description` lines.
+- The logic lives in `_includes/social-meta.html`, which the layout loads in place of the usual `{% seo %}` tag. You shouldn't need to edit it.
 
 ### Share a PDF or dataset
 

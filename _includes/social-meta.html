@@ -1,0 +1,48 @@
+{% comment %}
+  Written by Claude (Claude Code, claude-opus-5-5) with Andrew Hipp, 2026-12-20.
+  Link-preview ("card") tags for Bluesky, Mastodon, Slack, etc. Replaces {% seo %} in the layout.
+  Image:       page front matter `image:`, else the first image in the page, else the site banner.
+  Description: page front matter `description:`, else the page's first paragraph of text,
+               else the site tagline.
+  See "Link previews" in README.md.
+{% endcomment %}
+{%- capture seo_tags -%}{% seo %}{%- endcapture -%}
+
+{%- comment -%} Description {%- endcomment -%}
+{%- assign card_desc = page.description -%}
+{%- if card_desc == nil or card_desc == "" -%}
+  {%- assign paras = content | split: "<p>" -%}
+  {%- for chunk in paras offset: 1 -%}
+    {%- assign t = chunk | split: "</p>" | first | strip_html | normalize_whitespace | strip -%}
+    {%- if t != "" -%}{%- assign card_desc = t -%}{%- break -%}{%- endif -%}
+  {%- endfor -%}
+{%- endif -%}
+{%- if card_desc == nil or card_desc == "" -%}{%- assign card_desc = site.description -%}{%- endif -%}
+{%- assign card_desc = card_desc | strip_html | normalize_whitespace | truncate: 200 | escape -%}
+
+{%- comment -%} Image (only needed when the page doesn't set one; {% seo %} handles page.image) {%- endcomment -%}
+{%- unless page.image -%}
+  {%- assign card_img = "" -%}
+  {%- assign imgs = content | split: "<img " -%}
+  {%- if imgs.size > 1 -%}
+    {%- assign card_img = imgs[1] | split: 'src="' | slice: 1 | first | split: '"' | first -%}
+  {%- endif -%}
+  {%- if card_img == nil or card_img == "" -%}{%- assign card_img = site.header_image -%}{%- endif -%}
+  {%- unless card_img contains "://" -%}{%- assign card_img = card_img | absolute_url -%}{%- endunless -%}
+  {%- assign seo_tags = seo_tags | replace: '<meta name="twitter:card" content="summary" />', '<meta name="twitter:card" content="summary_large_image" />' -%}
+{%- endunless -%}
+
+{%- comment -%} Print {% seo %}'s tags minus its description lines, then ours {%- endcomment -%}
+{%- assign seo_lines = seo_tags | newline_to_br | split: "<br />" -%}
+{%- for line in seo_lines -%}
+  {%- unless line contains 'name="description"' or line contains 'og:description' %}
+{{ line | strip }}
+  {%- endunless -%}
+{%- endfor %}
+<meta name="description" content="{{ card_desc }}" />
+<meta property="og:description" content="{{ card_desc }}" />
+<meta name="twitter:description" content="{{ card_desc }}" />
+{%- unless page.image %}
+<meta property="og:image" content="{{ card_img }}" />
+<meta name="twitter:image" content="{{ card_img }}" />
+{%- endunless %}
