@@ -30,9 +30,15 @@ The Arboretum herbarium comprises five core collections:
 The herbarium depends on our more than 30 active volunteers, who collect plants, mount specimens, file and accession, make labels, enter data, image specimens, develop databases and aid in nomenclatural research, and assist in many other tasks. The herbarium is a lively and enjoyable place to work. If you are interested in volunteering with us, you can contact [Andrew Hipp, Herbarium Director and Lead Scientist in Plant Systematics](mailto:ahipp@mortonarb.org), [Marlene Hahn, Systematics Research Program Manager](mailto:mhahn@mortonarb.org), or [Lindsey Worcester, Herbarium Coordinator](mailto:lworcester@mortonarb.org), to discuss possibilities.
 
 ## Resources
+<div class="refs" markdown="1">
+[Guide to the common mosses of The Morton Arboretum](/assets/docs/Morton-Arboretum-Moss-Guide-2023.pdf){:target="_blank" rel="noopener noreferrer"} (Lampa, Kobal, Kobal and Armstrong 2023; PDF, 18 MB)
 
-- [Guide to the common mosses of The Morton Arboretum](/assets/docs/Morton-Arboretum-Moss-Guide-2023.pdf){:target="_blank" rel="noopener noreferrer"} (Lampa, Kobal, Kobal and Armstrong 2023; PDF, 18 MB)
-- [Checklist of the spontaneous plants of The Morton Arboretum and Hidden Lake Forest Preserve](/assets/docs/MortonArbPlantChecklist.v1-2.pdf){:target="_blank" rel="noopener noreferrer"} (Sturner and Hipp 2012; PDF)
-- [Fostering a Natural History Community](https://bioone.org/journals/systematic-botany/volume-50/issue-3/036364425X17658366236626/Fostering-a-Natural-History-Community/10.1600/036364425X17658366236626.full){:target="_blank" rel="noopener noreferrer"}. Hipp AL. 2025. Systematic Botany 50: 179–184.
-- [What is an herbarium?](https://www.quarantinepubliclibrary.com/what-is-an-herbarium-by-andrew-hipp){:target="_blank" rel="noopener noreferrer"} Hipp AL. 2020. Quarantine Public Library.
-- [Aquatic Invasive Plants and their Look-Alikes: A specimen-based guide to identication in the Great Lakes Region](/assets/docs/Worcester-et-al_AquaticInvasivePlantGuide.pdf){:target="_blank" rel="noopener noreferrer"}. Miller A, Worcester L, Hipp A, Cameron K. 2017. Lisle: The Morton Arboretum.
+[Checklist of the spontaneous plants of The Morton Arboretum and Hidden Lake Forest Preserve](/assets/docs/MortonArbPlantChecklist.v1-2.pdf){:target="_blank" rel="noopener noreferrer"} (Sturner and Hipp 2012; PDF)
+
+[Fostering a Natural History Community](https://bioone.org/journals/systematic-botany/volume-50/issue-3/036364425X17658366236626/Fostering-a-Natural-History-Community/10.1600/036364425X17658366236626.full){:target="_blank" rel="noopener noreferrer"}. Hipp AL. 2025. Systematic Botany 50: 179–184.
+
+[What is an herbarium?](https://www.quarantinepubliclibrary.com/what-is-an-herbarium-by-andrew-hipp){:target="_blank" rel="noopener noreferrer"} Hipp AL. 2020. Quarantine Public Library.
+
+[Aquatic Invasive Plants and their Look-Alikes: A specimen-based guide to identication in the Great Lakes Region](/assets/docs/Worcester-et-al_AquaticInvasivePlantGuide.pdf){:target="_blank" rel="noopener noreferrer"}. Miller A, Worcester L, Hipp A, Cameron K. 2017. Lisle: The Morton Arboretum.
+
+</div>
