@@ -4,6 +4,7 @@
 permalink: /herbarium/
 title: Herbarium
 ---
+<em>Link [here](https://mortonarb.org/science/herbarium/){:target="_blank" rel="noopener noreferrer"} for more details at the official Arboretum Herbarium page.</em>  
 
 ![Volunteers mounting herbarium specimens](/assets/img/herbarium-mounting.gif){: .right}
 
