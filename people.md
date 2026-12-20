@@ -20,7 +20,7 @@ Herbarium Director and Lead Scientist in Plant Systematics
 
 Andrew heads the herbarium and systematics laboratory, conducting research on the origins and implications of plant biodiversity.
 
-[Email](mailto:ahipp@mortonarb.org) · [Google Scholar](https://scholar.google.com/citations?user=v7xpOrsAAAAJ&hl=en) · [Bluesky](https://bsky.app/profile/andrewlhipp.bsky.social) · [Blog](https://botanistsfieldnotes.com/) · [iNaturalist](https://www.inaturalist.org/people/636781) · [CV](/assets/docs/cv/Hipp_CV_Dec2026.pdf)
+[Email](mailto:ahipp@mortonarb.org) · [CV](/assets/docs/cv/Hipp_CV_Dec2026.pdf) · [Google Scholar](https://scholar.google.com/citations?user=v7xpOrsAAAAJ&hl=en) · [Bluesky](https://bsky.app/profile/andrewlhipp.bsky.social) · [Blog](https://botanistsfieldnotes.com/) · [iNaturalist](https://www.inaturalist.org/people/636781)
 </div>
 </div>
 
