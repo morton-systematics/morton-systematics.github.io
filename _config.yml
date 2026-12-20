@@ -10,7 +10,7 @@ url: "https://morton-systematics.github.io"
 baseurl: ""
 
 # Shown in the footer
-footer: "The Morton Arboretum · Lisle, Illinois"
+footer: "[The Morton Arboretum](https://mortonarb.org/){:target="_blank" rel="noopener noreferrer"} · Lisle, Illinois"
 
 markdown: kramdown
 permalink: /news/:year/:month/:day/:title/
