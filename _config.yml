@@ -12,6 +12,11 @@ baseurl: ""
 # Shown in the footer
 footer: '<a href="https://mortonarb.org/" target="_blank" rel="noopener noreferrer">The Morton Arboretum</a> · Lisle, Illinois'
 
+# Visitor counts (https://www.goatcounter.com). This is the first part of the dashboard
+# address: for example, my-lab for my-lab.goatcounter.com. Leave it empty to turn counting off.
+# Only the published site is counted, not local previews.
+goatcounter_code: "mortonsystematics"
+
 markdown: kramdown
 permalink: /news/:year/:month/:day/:title/
 

@@ -51,7 +51,15 @@
       a.target = '_blank';
       a.rel = 'noopener noreferrer';
     }
+    // Label PDF links so GoatCounter (below) counts clicks on them.
+    if (pdf) {
+      a.dataset.goatcounterClick = 'pdf: ' + (external ? a.hostname : '') + a.pathname;
+      a.dataset.goatcounterTitle = a.textContent.trim();
+    }
   });
 </script>
+{% if jekyll.environment == "production" and site.goatcounter_code and site.goatcounter_code != "" %}
+<script data-goatcounter="https://{{ site.goatcounter_code }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+{% endif %}
 </body>
 </html>
