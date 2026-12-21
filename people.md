@@ -170,7 +170,7 @@ Kathleen Marie Garness is a scientific illustrator with a focus on regional flor
 Also Research Associates of the Herbarium: **Scott Kobal**, **Nick Stoynoff**, and **Gerould Wilhelm**.
 
 ## Distant neighbors
-Team Herbarium has been described as a Hotel California: you can check out, but you can never leave. Not in a bad way! But we have a number of people who are still lab-adjacent: alumni, some of them, others part of other labs or independent, all still active enough that we're putting them in the ["distant neighors"](https://www.google.com/books/edition/Distant_Neighbors/Hd4REAAAQBAJ?hl=en&gbpv=0){:target="_blank" rel="noopener noreferrer"} category for now. Alphabetized by first name, because why not: 
+Team Herbarium has been described as a Hotel California: you can check out, but you can never leave. Not in a bad way! But we have a number of people who are still lab-adjacent: alumni, some of them, others part of other labs or independent, all still active enough that we're putting them in the ["distant neighbors"](https://www.google.com/books/edition/Distant_Neighbors/Hd4REAAAQBAJ?hl=en&gbpv=0) category for now. Alphabetized by first name, because why not: 
 
 * Drew Larson, University of Edinburgh
 * Elliot Gardner, Case Western University

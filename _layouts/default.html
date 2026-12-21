@@ -42,5 +42,16 @@
 
   <footer id="colophon">{{ site.footer }}</footer>
 </div>
+<script>
+  // Open links to other sites, and links to PDFs, in a new tab.
+  document.querySelectorAll('a[href]').forEach(function (a) {
+    var external = /^https?:$/.test(a.protocol) && a.hostname !== location.hostname;
+    var pdf = /\.pdf$/i.test(a.pathname);
+    if (external || pdf) {
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+    }
+  });
+</script>
 </body>
 </html>

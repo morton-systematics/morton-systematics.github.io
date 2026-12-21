@@ -176,12 +176,14 @@ On research pages (or anywhere else), wrap a list of references in a `refs` bloc
 ```
 <div class="refs" markdown="1">
 
-Hipp AL, Manos PS. 2020. Genomic landscape of the global oak phylogeny. *New Phytologist* 226: 1198–1212. [doi](https://doi.org/...)
+Hipp AL, Manos PS, Hahn M, et al. 2020. [Genomic landscape of the global oak phylogeny](https://doi.org/10.1111/nph.16162). *New Phytologist* 226: 1198–1212.
 
-McVay JD, Hipp AL, Manos PS. 2017. A genetic legacy of introgression confounds phylogeny and biogeography in oaks. *Proc. R. Soc. B* 284: 20170300.
+McVay JD, Hipp AL, Manos PS. 2017. [A genetic legacy of introgression confounds phylogeny and biogeography in oaks](https://doi.org/10.1098/rspb.2017.0300). *Proc. R. Soc. B* 284: 20170300.
 
 </div>
 ```
+
+House style: link the article title to its DOI (`https://doi.org/...`), and italicize the journal name, or the book title for books and chapters.
 
 Keep the blank line after the opening `<div ...>` and before `</div>`. The indent size is set by the `.refs p` rule in `assets/css/style.css`.
 
@@ -212,6 +214,12 @@ Tips:
 - To check a page, paste its URL into the Bluesky post composer; the card preview appears before you post, so you don't need to publish anything. Or view the page source in your browser and look for the `og:image` and `og:description` lines.
 - The logic lives in `_includes/social-meta.html`, which the layout loads in place of the usual `{% seo %}` tag. You shouldn't need to edit it.
 
+### Links that open in a new tab
+
+You don't need to do anything special. Links to other websites and links to PDFs (including our own, in `assets/docs/`) open in a new tab automatically; links to other pages on this site open in the same tab. Just write a plain Markdown link, `[Link text](https://...)`. There's no need to add `{:target="_blank" ...}` after it.
+
+This is done by a short script at the bottom of `_layouts/default.html`.
+
 ### Share a PDF or dataset
 
 Put the file in `assets/docs/` (or `assets/code/` for scripts) and link to it: `[Link text](/assets/docs/file.pdf)`.
@@ -239,6 +247,7 @@ Every change is saved in the history. On GitHub, open the file and click **Histo
 ## How it works (for the curious)
 
 - [Jekyll](https://jekyllrb.com/) turns the Markdown files into HTML using the layout in `_layouts/default.html`.
+- A small script at the end of that layout makes external links and PDF links open in a new tab (CSS can't do this, and the `github-pages` build setup doesn't run custom Jekyll plugins).
 - `.github/workflows/pages.yml` runs Jekyll on GitHub's servers on every push to `main` and publishes the result to GitHub Pages.
 - The design is modeled on the *Twenty Eleven* theme of the lab's previous WordPress site.
 - Content was migrated from the WordPress site (2020–2024) and the earlier static lab site in December 2026.
