@@ -144,14 +144,14 @@ Evolution of geographic range size and population distribution in the genus *Bej
 </div>
 
 <div class="person" markdown="1">
-![Alan Whittemore](/assets/img/people/Whittemore_2025_china.jpg)
+![Lily Durkee](/assets/img/people/Durkee-2026.jpeg)
 <div markdown="1">
-### Alan Whittemore
-Research Associate, Herbarium
+### Lily Durkee
+NSF Postdoctoral Fellow, USGS & Colorado State University
 
-Plant systematics and evolution; woody plant evolution; Flora of North America; bryophytes 
+Genomics of the _Quercus_ ×_undulata_ hybrid oak complex and the ecology of associated cynipid gall wasps 
 
-[Email](mailto:atwhittemore@gmail.com)
+[Email](L.Durkee@colostate.edu) · [Google Scholar](https://clickprotect-us.emailsecurity.app/l/v1/8tVQgYz7LRMi) · [Web site](https://clickprotect-us.emailsecurity.app/l/v1/eYlXi3ebclqC)
 </div>
 </div>
 
