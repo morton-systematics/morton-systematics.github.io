@@ -58,6 +58,18 @@ Postdoctoral Researcher, Oak Population Genomics
 </div>
 </div>
 
+<div class="person" markdown="1">
+![John Pitelka](/assets/img/people/Pitelka-2026.png)
+<div markdown="1">
+### John Pitelka
+Research Intern, Forest Ecology and Herbarium
+
+Preparing, labeling, and organizing wood cross-sections for the Herbarium’s collection
+
+[Email](mailto:jpitelka@mortonarb.org)
+</div>
+</div>
+
 ## Students
 
 <div class="person" markdown="1">
