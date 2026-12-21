@@ -190,10 +190,8 @@ Team Herbarium has been described as a Hotel California: you can check out, but 
 * Jazmine Harry, Independent
 * Jeff Grant, Downers Grove North High School
 * Jesse Parker, University of Chicago
-* John Pitelka (Research Technician Fellow, 2026-27). Wood collection / Forest Ecology
 * Kasey Pham, National Tropical Botanical Garden
-* Lily Durkee, Ft. Collins Science Center
-* Marcial Escudero, University of Seville
+* Marcial Escudero, University of Seville (will be back in residence in summer 2027!)
 * Mary-Claire Glasenhardt, Independent
 * Mira Garner, University of Chicago
 * Will Yaeger, University of Chicago
