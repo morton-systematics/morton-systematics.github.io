@@ -62,6 +62,8 @@ Escudero M, Hipp AL, Waterway MJ, Valente LM. 2012b. [Diversification rates and 
 
 Hipp AL, Rothrock PE, Whitkus R, Weber JA. 2010. [Chromosomes tell half of the story: the correlation between karyotype rearrangements and genetic diversity in sedges, a group with holocentric chromosomes](https://doi.org/10.1111/j.1365-294X.2010.04741.x). *Molecular Ecology* 19: 3124–3138.
 
+Hipp A, Rothrock P, Roalson E. 2009. [The evolution of chromosome arrangements in _Carex_ (Cyperaceae)](https://link.springer.com/article/10.1007/s12229-008-9022-8). _The Botanical Review_ 75: 96–109.
+
 Hipp AL, Davis RD (illustrator), Cochrane TS (maps and appendices), Black M (maps and appendices). 2008. *[Field Guide to Wisconsin Sedges: An Introduction to the Genus Carex (Cyperaceae)](https://doi.org/10.2307/jj.36106193)*. Madison: University of Wisconsin Press.
 
 Hipp AL. 2007. [Non-uniform processes of chromosome evolution in sedges (Carex: Cyperaceae)](https://doi.org/10.1111/j.1558-5646.2007.00183.x). *Evolution* 61: 2175–2194.
