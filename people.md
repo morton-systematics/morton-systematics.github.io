@@ -129,7 +129,7 @@ Molecular evidence regarding putative oak hybrids in the Arboretum's living coll
 </div>
 </div>
 
-## Research associates
+## Research Affiliates
 
 <div class="person" markdown="1">
 ![Senna Robeson](/assets/img/people/robeson.jpg)
@@ -140,6 +140,18 @@ Former PhD student,  U. of Chicago, now Dr. Robeson!
 Evolution of geographic range size and population distribution in the genus *Bejaria* (tarflowers), and leaf morphology in *Acer* series *Saccharodendron* (hard maples).
 
 [Email](mailto:sbrobeson@uchicago.edu)
+</div>
+</div>
+
+<div class="person" markdown="1">
+![Alan Whittemore](/assets/img/people/Whittemore_2025_china.jpg)
+<div markdown="1">
+### Alan Whittemore
+Research Affiliate, Herbarium
+
+Plant systematics and evolution; woody plant evolution; Flora of North America; bryophytes
+
+[Email](mailto:atwhittemore@gmail.com)
 </div>
 </div>
 
@@ -159,7 +171,7 @@ Genomics of the _Quercus_ ×_undulata_ hybrid oak complex and the ecology of ass
 ![Wayne Lampa](/assets/img/people/lampa.jpg)
 <div markdown="1">
 ### Wayne Lampa
-Research Associate, Herbarium
+Research Affiliate, Herbarium
 
 Author of *The Phoenix Land: The Natural History of DuPage County*. Working on the moss flora of the county, [more than 980 collections to date](https://bryophyteportal.org/portal/collections/list.php?db=29&collector=Lampa).
 
@@ -171,7 +183,7 @@ Author of *The Phoenix Land: The Natural History of DuPage County*. Working on t
 ![Kathleen Garness](/assets/img/people/garness.jpg)
 <div markdown="1">
 ### Kathleen Garness
-Research Associate, Herbarium
+Research Affiliate, Herbarium
 
 Kathleen Marie Garness is a scientific illustrator with a focus on regional floristics, especially the Orchidaceae. Her work has been exhibited at Kew Gardens London and the Smithsonian National Museum of Natural History, among other venues. She loves sharing her passion for plants with all ages. Recent collaborators include the Field Museum, Indiana Academy of Science, and Conservation Research Institute.
 
@@ -179,7 +191,7 @@ Kathleen Marie Garness is a scientific illustrator with a focus on regional flor
 </div>
 </div>
 
-Also Research Associates of the Herbarium: **Scott Kobal**, **Nick Stoynoff**, and **Gerould Wilhelm**.
+Also Research Affiliates of the Herbarium: **Scott Kobal**, **Nick Stoynoff**, and **Gerould Wilhelm**.
 
 ## Distant neighbors
 Team Herbarium has been described as a Hotel California: you can check out, but you can never leave. Not in a bad way! But we have a number of people who are still lab-adjacent: alumni, some of them, others part of other labs or independent, all still active enough that we're putting them in the ["distant neighbors"](https://www.google.com/books/edition/Distant_Neighbors/Hd4REAAAQBAJ?hl=en&gbpv=0) category for now. Alphabetized by first name, because why not: 
