@@ -6,7 +6,9 @@ permalink: /publications/
 title: Publications
 ---
 
-*A sample of publications from our lab over the past few years, not exhaustive. For more complete publication lists, see Google Scholar pages for [PI Hipp](https://scholar.google.com/citations?user=v7xpOrsAAAAJ&hl=en) and [individual lab members](/people/). Past or present lab members (including visiting researchers) are in bold.*
+*A sample of publications from our lab over the past few years, not exhaustive and not updated for the past few years. Our current and more complete publication lists are on Google Scholar profiles for [PI Hipp](https://scholar.google.com/citations?user=v7xpOrsAAAAJ&hl=en) and [individual lab members](/people/). Past or present lab members (including visiting researchers) are in bold.*
+
+*For selected publications for research projects and themes, see (/research/) pages.*
 
 ## 2022
 
