@@ -163,7 +163,7 @@ NSF Postdoctoral Fellow, USGS & Colorado State University
 
 Genomics of the _Quercus_ ×_undulata_ hybrid oak complex and the ecology of associated cynipid gall wasps 
 
-[Email](L.Durkee@colostate.edu) · [Google Scholar](https://clickprotect-us.emailsecurity.app/l/v1/8tVQgYz7LRMi) · [Web site](https://clickprotect-us.emailsecurity.app/l/v1/eYlXi3ebclqC)
+[Email](mailto:L.Durkee@colostate.edu) · [Google Scholar](https://scholar.google.com/citations?user=uO8nR5kAAAAJ&hl=en&authuser=1&inst=5778974199078678248) · [Web site](https://www.lilydurkee.com/)
 </div>
 </div>
 
