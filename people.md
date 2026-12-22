@@ -59,7 +59,7 @@ Postdoctoral Researcher, Oak Population Genomics
 </div>
 
 <div class="person" markdown="1">
-![John Pitelka](/assets/img/people/Pitelka-2026.png)
+![John Pitelka](/assets/img/people/Pitelka-2026.jpg)
 <div markdown="1">
 ### John Pitelka
 Research Intern, Forest Ecology and Herbarium

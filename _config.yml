@@ -34,3 +34,4 @@ exclude:
   - LICENSE
   - Gemfile
   - Gemfile.lock
+  - assets/img/people/archive
