@@ -15,9 +15,9 @@ This project has been supported by NSF-DEB Award #1146488, 2012–2016, the Arbo
 ## Selected publications
 <div class="refs" markdown="1">
 
-Althaus KN, Hahn M, Alvarez-Clare S, Cavender-Bares J, Coombes AJ, González-Elizondo MS, González-Rodríguez A, Manos PS, Rodríguez-Correa H, Valencia-Ávalos- S, et al. 2026. [Timing and origins of Mexican and Central American oak diversity](https://doi.org/10.1073/pnas.2537040123). *Proceedings of the National Academy of Sciences of the United States of America* 123: e2537040123.
+Hipp AL, Althaus KN, Fuller EL, Hahn M, Larson DA, Mohn RA, Wang B, Manos PS. 2027 [in press]. [Resolving the oak tree of life: comparing RADseq and whole genome resequencing methods for oak phylogenetics](https://doi.org/10.64898/2026.05.14.725274). bioRxiv: 2026.05.14.725274.
 
-Hipp AL, Althaus KN, Fuller EL, Hahn M, Larson DA, Mohn RA, Wang B, Manos PS. 2026. [Resolving the oak tree of life: comparing RADseq and whole genome resequencing methods for oak phylogenetics](https://doi.org/10.64898/2026.05.14.725274). bioRxiv: 2026.05.14.725274.
+Althaus KN, Hahn M, Alvarez-Clare S, Cavender-Bares J, Coombes AJ, González-Elizondo MS, González-Rodríguez A, Manos PS, Rodríguez-Correa H, Valencia-Ávalos- S, et al. 2026. [Timing and origins of Mexican and Central American oak diversity](https://doi.org/10.1073/pnas.2537040123). *Proceedings of the National Academy of Sciences of the United States of America* 123: e2537040123.
 
 Koontz A, Alvarez-Claire S, Black A, Byrne A, Eason M, Griswold E, Hahn M, Haidet M, Knapp W, Loyd A, et al. 2026. [Assessing the population genetics of Quercus tardifolia and other red oaks in west Texas](https://doi.org/10.1086/743379). *International Journal of Plant Sciences* 187: 531–544.
 
